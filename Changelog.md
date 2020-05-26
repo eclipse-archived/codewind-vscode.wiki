@@ -24,7 +24,7 @@
     - This is useful if your network connection, or a proxy connection, is lost briefly but then restored - the connection will reconnect after a short delay.
     - https://github.com/eclipse/codewind/issues/2640
     - See https://github.com/eclipse/codewind/issues/2640#issuecomment-632896965 for a more detailed breakdown of the reconnect behaviour
-- When Codewind starts, old versions of the backend binaries which it downloads (`cwctl` and `appsody`) are now deleted from disk to save space
+- When Codewind starts, old versions of the backend binaries (`cwctl` and `appsody`) are now deleted from disk to save space
     - https://github.com/eclipse/codewind/issues/2869
 - If an active project is deleted from disk, Codewind will now delete it automatically
     - https://github.com/eclipse/codewind/issues/2278
