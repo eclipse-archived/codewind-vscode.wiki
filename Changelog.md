@@ -1,5 +1,58 @@
 # Changelog
 
+## 0.13.0 (June 2020)
+
+- Remote Debug
+    - Node.js, Spring, and Microprofile projects can now be debugged on Kubernetes.
+    - https://github.com/eclipse/codewind/issues/1990
+    - https://github.com/eclipse/codewind/issues/2573
+- Diagnostics
+    - The `Codewind: Capture Diagnostics` command has been added. 
+    - This executes `cwctl diagnostics` to capture VS Code and Codewind logs
+    - The zip created by this command should be uploaded with bug reports
+    - https://github.com/eclipse/codewind/issues/2851
+- If a load test is run through the Performance Dashboard, the load runner status is now shown in a VS Code notification
+    - https://github.com/eclipse/codewind/issues/2739
+- After creating a project, the project's logs are now shown as they become available
+    - This can be disabled through a preference
+    - https://github.com/eclipse/codewind/issues/2755
+- A project's currently available logs are now visible in the Project Overview and can be managed from there
+    - https://github.com/eclipse/codewind/issues/2755
+- A modified version of the `Codewind: Manage Logs` command is now available in Che
+    - https://github.com/eclipse/codewind/issues/2755
+- Codewind will now try and reconnect to a remote connection that it has lost the connection to, in the background.
+    - This is useful if your network connection, or a proxy connection, is lost briefly but then restored - the connection will reconnect after a short delay.
+    - https://github.com/eclipse/codewind/issues/2640
+    - See https://github.com/eclipse/codewind/issues/2640#issuecomment-632896965 for a more detailed breakdown of the reconnect behaviour
+- When Codewind starts, old versions of the backend binaries which it downloads (`cwctl` and `appsody`) are now deleted from disk to save space
+    - https://github.com/eclipse/codewind/issues/2869
+- If an active project is deleted from disk, Codewind will now delete it automatically
+    - https://github.com/eclipse/codewind/issues/2278
+    - https://github.com/eclipse/codewind/issues/2772
+- Template source addition and removal is now reported immediately
+    - https://github.com/eclipse/codewind/issues/2776
+- A warning is now shown if a project directory is added to multiple connections (but it is still allowed)
+    - https://github.com/eclipse/codewind/issues/2922
+- Remote connections that are disabled by the user now stay disabled after restarting VS Code
+    - https://github.com/eclipse/codewind/issues/2823
+- The location of the Codewind extension logs is now is now reported at the top of the Codewind output stream, so it's easier to find
+    - https://github.com/eclipse/codewind-vscode/pull/600
+- The Codewind output stream now logs timestamps and time elapsed for each command
+    - https://github.com/eclipse/codewind-vscode/pull/607/commits/bb55fe7f2c5ea5fc5e92962f5a83ce960d768e0e
+
+### Bug Fixes
+- Fix a problem where project files failed to be deleted on Windows
+    - Also adds a warning message if the extension is going to reload because the workspace folders are changed
+    - https://github.com/eclipse/codewind/issues/2456
+- Update some colours in the webviews since they changed in VS Code 1.45
+    - Fixes the table header in the Template Sources and Image Registry pages
+    - https://github.com/eclipse/codewind-vscode/pull/596
+- Fix a problem where a connection connecting after restarting VS Code couldn't be cancelled
+    - https://github.com/eclipse/codewind/issues/2824
+- Fix a problem where webviews were not always closed when the extension was deactivated
+    - https://github.com/eclipse/codewind/issues/2878
+
+
 ## 0.12.0 (May 2020)
 - Remote Container Shell
     - Remote/Kubernetes projects now have the Open Container Shell action available.
