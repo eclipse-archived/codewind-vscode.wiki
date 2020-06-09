@@ -9,7 +9,7 @@
 - Diagnostics
     - The `Codewind: Capture Diagnostics` command has been added. 
     - This executes `cwctl diagnostics` to capture VS Code and Codewind logs
-    - The zip created by this command should be uploaded with bug reports
+    - The .zip file created by this command should be uploaded with bug reports
     - https://github.com/eclipse/codewind/issues/2851
 - If a load test is run through the Performance Dashboard, the load runner status is now shown in a VS Code notification
     - https://github.com/eclipse/codewind/issues/2739
