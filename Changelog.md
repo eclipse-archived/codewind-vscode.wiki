@@ -1,5 +1,24 @@
 # Changelog
 
+## 0.14.0 (July 2020)
+- Secure template sources
+    - Template sources that require authentication can now be added to Codewind.
+    - Authentication can be provided using a username and password, or using an access token.
+    - https://github.com/eclipse/codewind/issues/2647
+- Project linking
+    - Codewind projects can now be 'linked' together. Linking a project to another project means that the "link target" project will have the other project's hostname exposed in a user-defined environment variable.
+    - That is, linking project A to project B through the `PROJECT_A` environment variable means that project B can access `PROJECT_A` in its code to get the current hostname of project B so that project A can use project B.
+    - https://github.com/eclipse/codewind/issues/2852
+- Project overview update
+   - The project overview has undergone another visual update.
+   - https://github.com/eclipse/codewind-vscode/pull/620
+    - Many fields in the Project Overview and Template Sources page can now be right-clicked to copy the value.
+   - https://github.com/eclipse/codewind/issues/1153
+
+### Bugfixes:
+   - https://github.com/eclipse/codewind/issues/3165
+
+
 ## 0.13.0 (June 2020)
 
 - Remote Debug
