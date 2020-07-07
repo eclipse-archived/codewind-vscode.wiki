@@ -17,6 +17,7 @@
 
 ### Bugfixes:
    - https://github.com/eclipse/codewind/issues/3165
+   - https://github.com/eclipse/codewind/issues/3158
 
 
 ## 0.13.0 (June 2020)
